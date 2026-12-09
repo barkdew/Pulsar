@@ -1,0 +1,281 @@
+#BMG
+
+   58a	= {CC}cc
+   7de	= Homebrew Channel
+   7ea	= Return to The Homebrew Channel.
+   bbf	= {CC}cc\n
+	+ \z{800,32}Bikes Only
+   bc3	= {CC}cc\n
+	+ \z{800,32}Karts and Bikes
+   d54	= {CC}cc
+   d58	= {CC}cc class for experts.
+  10e0	= The next race is {CC}cc class!
+  10e5	= The next race is {CC}cc class!
+  10e8	= The next race is {CC}cc class!
+  1f4b	= Congratulations!\n
+	+ You have unlocked the {CC}cc\n
+	+ Grand Prix (karts and bikes)!
+  1fae	= You've won the {CC}cc Leaf Cup!
+  1fb4	= You've earned Rank \u{f061} in all {CC}cc Retro Grand Prix Cups!
+  1fbd	= You've won the {CC}cc Special Cup!
+  1fcc	= You've earned Rank \u{f061} in all {CC}cc Retro Grand Prix Cups!
+  1fda	= You've won the {CC}cc Lightning Cup!
+  1fdb	= You've earned Rank \u{f061} in all {CC}cc Wii Grand Prix Cups!
+  1fdd	= You've won the {CC}cc Star Cup!
+  1fe2	= You've earned trophies in all {CC}cc Cups!
+  210e	= Congratulations, %ls!\n
+	+ \n
+	+ As a reward for earning trophies in\n
+	+ all {CC}cc Cups, a new Engine Class\n
+	+ has become available:\n
+	+ \n
+	+ {CC}cc (Karts and Bikes)
+  2178	= Kick
+  2179	= Kick player.
+  217a	= Kick this player from the room?
+
+  2700	= \z{802,110000}\n\z{802,110001}
+  2701	= You have earned a \u{f06a}!
+  2702	= \z{802,110000} Grand Prix - Race \z{a02,1000000000} of 
+	+ \z{a02,1000010000}
+  2703	= Choose the next track.
+  2704	= Random Track
+  2800	= 150cc
+  2801	= 200cc
+  2802	= 150\n
+	+ Feather
+  2803	= 200\n
+	+ Feather
+  2810	= 150cc
+  2811	= 200cc
+  2812	= 150cc Feather
+  2813	= 200cc Feather
+  2820	= 150cc Time Trials.
+  2821	= 200cc Time Trials.
+  2822	= 150cc Time Trials with Feathers.
+  2823	= 200cc Time Trials with Feathers.
+  282f	= \z{802,110000} Time Trials
+  2830	= \z{802,110000} Time Trials: \z{a02,1000000000}\u{f06a} / 
+	+ \z{a02,1000010000}
+  2831	= \z{802,110000} Time Trials
+  2832	= \z{802,110000} Time Trials: \z{802,110001}
+  2833	= No Trophy
+  2834	= \u{f06a}
+  2840	= Select Ghost
+  2841	= Ghost Selected
+  2842	= \z{a02,1000000000}/3 Ghosts Selected
+  2843	=
+  2844	=
+  2845	=
+  2846	=
+  2847	= Press the A Button
+  2848	= Nintendo
+  2849	= \z{a02,2000000000}
+  284a	= Assign players to teams
+  284b	= Unable to join due to Room Key mismatch.\n
+	+ Check your pack version.
+  284c	= Issues creating lobby.\n
+	+ Check your pack version.
+  2850	= It's the same as normal VS Race.
+  2851	= OnlineTT
+  2852	= I'm in a CTWW!
+  2853	= 200cc VS Race
+  2854	= To \z{a02,1000000000} \u{246e}\z{802,110000}\z{802,110001}
+	+ \z{802,110002}\z{802,110003}\z{802,110004}\z{802,110005}\z{802,110006}
+	+ \z{802,110007}\z{802,110008}
+  2860	= Knocked Out!
+  2861	= \z{802,120000} wins the KO!
+  2862	= Average Position Percent
+  2863	= Total time in danger
+  2864	= Races almost knocked out
+  2865	= No Elimination - Race \z{a02,1000000000}
+  2866	= Single Elimination - Race \z{a02,1000000000}
+  2867	= Double Elimination - Race \z{a02,1000000000}
+  2868	= Triple Elimination - Race \z{a02,1000000000}
+  2869	= Quadruple Elimination - Race \z{a02,1000000000}
+  286a	= Spectate
+  286b	= Quit
+  286c	= Tied!
+  2900	= Settings
+  2901	= Modify your settings.
+  2902	= Settings
+  2903	= \z{800,46}Change\n
+	+ \z{800,46}Combo\040
+  2910	= Change Teams
+  2911	= Assign each player to a team.
+  2912	= Enabled
+  2913	= Disabled
+  2914	= We're playing OnlineTT!
+  2915	= We're playing KO!
+  2916	= We're playing KO OnlineTT!
+  2917	= We're playing Team OnlineTT!
+  2918	= We're playing Team KO!
+  2919	= We're playing Team KO OnlineTT!
+  2f00	= Save
+  2f01	= \z{800,55}Menu
+  2f02	= \z{800,55}Race
+  2f03	= \z{800,55}Host
+  2f04	= \z{800,55}Visuals
+  2f05	= \z{800,55}Sound
+  2f10	= Save these settings.
+  2f11	= Access your menu settings.
+  2f12	= Access your race settings.
+  2f13	= Access your host settings.
+  2f14	= Access your visual settings.
+  2f15	= Access your sound settings.
+  2f20	= Menu Settings
+  2f21	= Race Settings
+  2f22	= Host Settings
+  2f23	= Visual Settings
+  2f24	= Sound Settings
+  
+  3000	= Fast Menus
+  3001	= CT Layout
+  3002	= Regs in Random
+  3010	= Disabled
+  3011	= Enabled
+  3020	= Default
+  3021	= Alphabetical
+  3030	= Disabled
+  3031	= Enabled
+  3100	= Menus will animate at the default speed.
+  3101	= Removes the animation on button press.
+  3200	= Use the default pack layout.
+  3201	= Custom tracks will be ordered alphabetically.
+  3300	= Nintendo tracks will not appear in Random Courses.
+  3301	= Nintendo tracks will appear in Random Courses. Only affects offline.
+  
+  4000	= Input Display
+  4001	= Mii Heads
+  4002	= Battle Glitch
+  4003	= Draggable Blues
+  4004	= Speedometer
+  4010	= Disabled
+  4011	= Enabled
+  4012	= Standard
+  4020	= Disabled
+  4021	= Enabled
+  4030	= Disabled
+  4031	= Enabled
+  4040	= Disabled
+  4041	= Enabled
+  4050	= Enabled
+  4051	= Disabled
+  4100	= Don't display inputs.
+  4101	= Display dynamic input HUD.
+  4102	= Display basic input HUD.
+  4200	= Character icons will show on the minimap.
+  4201	= Mii Heads will show on the minimap.
+  4300	= Player names will fade at the usual distance.
+  4301	= Player names will be visible from very far.
+  4400	= Blue shells will behave normally.
+  4401	= Holding the item button will cause blue shells to drag.
+  4500	= The speedometer will be enabled.
+  4501	= The speedometer will be disabled.
+  4700	= Speedometer Digit
+  4710	= None
+  4711	= 1 digit
+  4712	= 2 digits
+  4713	= 3 digits
+  4800	= The speedometer will have zero digits.
+  4801	= The speedometer will have a one digit.
+  4802	= The speedometer will have a two digits.
+  4803	= The speedometer will have a three digits.
+  
+
+  5000	= CC
+  5001	= Allow Mii Heads
+  5002	= Track Selection
+  5003	= Random Items
+  5004	= Mega TCs
+  5010	= Normal
+  5011	= 150 Only
+  5012	= {CC} Only
+  5013	= Mirror Only
+  5020	= Disabled
+  5021	= Enabled
+  5030	= CTs only
+  5031	= CTs & RTs
+  5032	= RTs only
+  5040	= Disabled
+  5041	= Enabled
+  5050	= Disabled
+  5051	= Enabled
+  5100	= Normal distribution
+  5101	= 150cc only
+  5102	= {CC}cc only
+  5103	= Mirror only
+  5200	= Disable Mii Heads irrespective of players' settings.
+  5201	= Allow players to use Mii Heads.
+  5300	= Players can only choose custom tracks.
+  5301	= Players can choose all tracks.
+  5302	= Players can only choose regular tracks.
+  5400	= Item probabilities are normal.
+  5401	= Items are random, but still following vanilla item limits.
+  5500	= Thunder Clouds shock you for 3 seconds.
+  5501	= TCs give a Mega Mushroom effect instead of shocking.
+  5700	= Races Per GP
+  5710	= 4
+  5711	= 5
+  5712	= 6
+  5713	= 7
+  5714	= 8
+  5715	= 9
+  5716	= 10
+  5717	= 11
+  5718	= 12
+  5719	= 16
+  571a	= 32
+  571b	= 64
+  571c	= 1
+  571d	= 2
+  571e	= 3
+  5800	= Grand Prix will be 4 races each.
+  5801	= Grand Prix will be 5 races each.
+  5802	= Grand Prix will be 6 races each.
+  5803	= Grand Prix will be 7 races each.
+  5804	= Grand Prix will be 8 races each.
+  5805	= Grand Prix will be 9 races each.
+  5806	= Grand Prix will be 10 races each.
+  5807	= Grand Prix will be 11 races each.
+  5808	= Grand Prix will be 12 races each.
+  5809	= Grand Prix will be 16 races each.
+  580a	= Grand Prix will be 32 races each.
+  580b	= Grand Prix will be 64 races each.
+  580c	= There will be 1 (one) race.
+  580d	= Grand Prix will be 2 races each.
+  580e	= Grand Prix will be 3 races each.
+  
+  6000	= De-Flicker
+  6001	= Limit FPS
+  6002	= FOV
+  6010	= Disabled
+  6011	= Enabled
+  6020	= 60 FPS
+  6021	= 30 FPS
+  6030	= Default
+  6031	= 16:9
+  6032	= 4:3
+  6100	= Image will be softer.
+  6101	= Image will be sharper.
+  6200	= The game attempts to run at 60fps.
+  6201	= The game will only attempt to run at 30fps.
+  6300	= FOV is based off of your Wii's native aspect ratio.
+  6301	= FOV is based off of the game's 16:9 aspect ratio.
+  6302	= FOV is based off of the game's 4:3 aspect ratio.
+  
+  7000	= Music
+  7001	= Music SpeedUp
+  7002	= Pack Music
+  7010	= Enabled
+  7011	= Disabled
+  7020	= Disabled
+  7021	= Enabled
+  7030	= Disabled
+  7031	= Enabled
+  7100	= Default music behaviour.
+  7101	= Disables all music.
+  7200	= Track music will normally transition to the fast lap file.
+  7201	= Track music will speedup without a transition on final lap.
+  7300	= Track specific music is disabled.
+  7301	= Track specific music is enabled.
