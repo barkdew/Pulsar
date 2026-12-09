@@ -5,7 +5,7 @@ If you are planning to use this code for your own project, this information is n
 
 Countdown Mode, while also loading a separate GCT, uses its own Code.pul. You can find any changes made in that by searching comments containing CTDN. The GCT can be found in the CORE pack in lpr\CORE\CTDN, which is modified from the one made for [Japanese CT Collection Reboot](https://mkwiiki.org/wiki/Japanese_CT_Collection_Reboot).
 
-The Mega TCs flag has been repurposed for enabling gameplay differences in Hack Pack v6. These are the No Bullet Bill Icon code by [Gabriela](https://github.com/Gabriela-Orzechowska), and removing Bloopers/POWs/TCs from the item roulette. The Ultra Mini Turbos flag was initially repurposed for Hack Pack vX support, which was never finished.
+The Mega TCs flag has been repurposed for enabling gameplay differences in Hack Pack v6. These are the No Bullet Bill Icon code by [AmiTami](https://github.com/Ami-Tami), and removing Bloopers/POWs/TCs from the item roulette. The Ultra Mini Turbos flag was initially repurposed for Hack Pack vX support, which was never finished.
 
 ## Licensing
 All source code in this repository is licensed under GPLv3. See LICENSE.
