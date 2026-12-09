@@ -10,8 +10,8 @@ namespace Settings {
 
 class Params {
 public:
-    static const int pulsarPageCount = 5;
-    static const int userPageCount = 0;
+    static const int pulsarPageCount = 6;
+    static const int userPageCount = 3;
     static const int pageCount = pulsarPageCount + userPageCount;
 
     static const int maxRadioCount = 6; //per page, due to space
@@ -32,11 +32,14 @@ enum Type {
     SETTINGSTYPE_HOST,
     SETTINGSTYPE_OTT,
     SETTINGSTYPE_KO,
+	SETTINGSTYPE_MENU2,
 };
 
 //If you want to add settings to your packs, they go in this enum, and GetUserSettingValue should be used to obtain the value of a given setting
 enum UserType {
-
+	SETTINGSTYPE_MENU3,
+	SETTINGSTYPE_MENU4,
+	SETTINGSTYPE_MENU5,
 };
 
 }//namespace Settings
@@ -80,17 +83,49 @@ enum KOSettings {
 };
 
 enum Menu2Settings {
-    SETTINGOTT_ONLINE = 0,
-    SETTINGOTT_ALLOWCHANGECOMBO = 1,
+	SETTINGSTAT_TOGGLE = 0,
+	SETTINGSTAT_TYPE = 1,
+	
     SETTINGOTT_MUTEPTANDPLAYERS = 2,
     SETTINGOTT_OFFLINE = 3,
     SETTINGOTT_ALLOWUMTS = 4,
 	SETTINGKO_ENABLED = 5,
-    SETTINGKO_FINAL = 6,
-	SETTINGHOST_RADIO_HOSTWINS = 7,
-	SETTINGMENU2_RADIO_BLUR = 8,
-    SETTINGKO_KOPERRACE = 0 + 6,
-    SETTINGKO_RACESPERKO = 1 + 6,
+	SETTINGOTT_ALLOWCHANGECOMBO = 6,
+	
+	SETTINGSTAT_WEIGHT = 0 + 6,
+	SETTINGSTAT_SPEED = 1 + 6,
+	
+	SETTINGKO_KOPERRACE = 2 + 6,
+};
+
+enum Menu3Settings {
+	
+	SETTINGOTT_ONLINE = 0,
+    SETTINGKO_FINAL = 1,
+	SETTINGHOST_RADIO_HOSTWINS = 2,
+	SETTINGMENU2_RADIO_BLUR = 3,
+	
+	
+	SETTINGSTAT_HANDLING = 0 + 6,
+	SETTINGSTAT_ACCEL = 1 + 6,
+	
+	SETTINGKO_RACESPERKO = 2 + 6,
+    
+};
+
+enum Menu4Settings {
+	
+	
+	SETTINGSTAT_OFFROAD = 0 + 6,
+	SETTINGSTAT_DRIFT = 1 + 6,
+    
+};
+
+enum Menu5Settings {
+	
+	SETTINGSTAT_TRACTION = 0 + 6,
+	SETTINGSTAT_MINITURBO = 1 + 6,
+    
 };
 
 //MENU SETTINGS
@@ -159,6 +194,104 @@ enum MenuSetting2FOV {
     MENUSETTING2_FOV_DEFAULT,
     MENUSETTING2_FOV_169,
     MENUSETTING2_FOV_43
+};
+
+enum MenuSetting2StatMod {
+    STATSETTING_DISABLED = 0x0,
+    STATSETTING_ENABLED = 0x1
+};
+
+enum MenuSetting2Speed {
+    STATSETTING_SPEED_4,
+    STATSETTING_SPEED_8,
+    STATSETTING_SPEED_12,
+    STATSETTING_SPEED_24,
+    STATSETTING_SPEED_32,
+    STATSETTING_SPEED_64,
+    STATSETTING_SPEED_2,
+    //space for a 7th setting is available
+};
+
+enum MenuSetting2Weight {
+    STATSETTING_WEIGHT_4,
+    STATSETTING_WEIGHT_8,
+    STATSETTING_WEIGHT_12,
+    STATSETTING_WEIGHT_24,
+    STATSETTING_WEIGHT_32,
+    STATSETTING_WEIGHT_64,
+    STATSETTING_WEIGHT_2,
+    //space for a 7th setting is available
+};
+
+enum MenuSetting3Accel {
+    STATSETTING_ACCEL_4,
+    STATSETTING_ACCEL_8,
+    STATSETTING_ACCEL_12,
+    STATSETTING_ACCEL_24,
+    STATSETTING_ACCEL_32,
+    STATSETTING_ACCEL_64,
+    STATSETTING_ACCEL_2,
+    //space for a 7th setting is available
+};
+
+enum MenuSetting3Handling {
+    STATSETTING_HANDLING_4,
+    STATSETTING_HANDLING_8,
+    STATSETTING_HANDLING_12,
+    STATSETTING_HANDLING_24,
+    STATSETTING_HANDLING_32,
+    STATSETTING_HANDLING_64,
+    STATSETTING_HANDLING_2,
+    //space for a 7th setting is available
+};
+
+enum MenuSetting2Type {
+    STATSETTING_OUTSIDE = 0x0,
+    STATSETTING_INSIDE = 0x1
+};
+
+enum MenuSetting4Drift {
+    STATSETTING_DRIFT_4,
+    STATSETTING_DRIFT_8,
+    STATSETTING_DRIFT_12,
+    STATSETTING_DRIFT_24,
+    STATSETTING_DRIFT_32,
+    STATSETTING_DRIFT_64,
+    STATSETTING_DRIFT_2,
+    //space for a 7th setting is available
+};
+
+enum MenuSetting4Offroad {
+    STATSETTING_OFFROAD_4,
+    STATSETTING_OFFROAD_8,
+    STATSETTING_OFFROAD_12,
+    STATSETTING_OFFROAD_24,
+    STATSETTING_OFFROAD_32,
+    STATSETTING_OFFROAD_64,
+    STATSETTING_OFFROAD_2,
+    //space for a 7th setting is available
+};
+
+enum MenuSetting5Miniturbo {
+    STATSETTING_TURBO_4,
+    STATSETTING_TURBO_8,
+    STATSETTING_TURBO_12,
+    STATSETTING_TURBO_24,
+    STATSETTING_TURBO_32,
+    STATSETTING_TURBO_64,
+    STATSETTING_TURBO_2,
+    //space for a 7th setting is available
+};
+
+enum MenuSetting5Traction {
+    STATSETTING_TRACTION_4,
+    STATSETTING_TRACTION_8,
+    STATSETTING_TRACTION_12,
+    STATSETTING_TRACTION_24,
+    STATSETTING_TRACTION_32,
+    STATSETTING_TRACTION_64,
+    STATSETTING_TRACTION_2,
+    //space for a 7th setting is available
 };
 
 //RACE SETTINGS
