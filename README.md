@@ -7,6 +7,20 @@ Countdown Mode, while also loading a separate GCT, uses its own Code.pul. You ca
 
 The Mega TCs flag has been repurposed for enabling gameplay differences in Hack Pack v6. These are the No Bullet Bill Icon code by [AmiTami](https://github.com/Ami-Tami), and removing Bloopers/POWs/TCs from the item roulette. The Ultra Mini Turbos flag was initially repurposed for Hack Pack vX support, which was never finished.
 
+## Editing text without rebuilding Config.pul
+`RaceAssets.szs` contains a text file, `message/Config.bmg`. Any text in it replaces the text with the same ID in Config.pul and in the game, both in the menus and in races. It is read once when the game starts. If the file is missing or broken, Config.pul's text is used as before.
+
+To add or change texts with [Wiimm's SZS Tools](https://szs.wiimm.de/):
+1. `wszst extract RaceAssets.szs`
+2. `wbmgt decode RaceAssets.d/message/Config.bmg`, then edit `Config.txt` next to it. It is written like `PulsarBMG.txt`, but write the actual CC instead of `{CC}`.
+3. `wbmgt encode RaceAssets.d/message/Config.txt --overwrite`, then move `Config.txt` out of the folder.
+4. `wszst create RaceAssets.d --overwrite`
+
+Good to know:
+- The packs share the `RaceAssets.szs` in `lpr/CORE/Assets`, so a text in it changes in every pack. For a single pack, put a copy of `RaceAssets.szs` in that pack's own `Assets` folder.
+- These texts also replace the ones set with "Edit Pulsar BMGs" in the pack creator, so only add the ones you want to change.
+- Leave track and cup names in Config.pul. Their IDs depend on the order of the tracks and would no longer match after a track update.
+
 ## Licensing
 All source code in this repository is licensed under GPLv3. See LICENSE.
 
